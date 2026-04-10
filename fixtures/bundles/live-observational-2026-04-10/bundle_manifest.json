@@ -1,0 +1,207 @@
+{
+  "schema_family": "pft.validator_benchmark_evidence_bundle",
+  "schema_version": "1.0",
+  "bundle_id": "live-observational-2026-04-10",
+  "created_at": "2026-04-10T14:32:34+00:00",
+  "provenance": {
+    "toolkit_name": "pft-validator-benchmark-evidence-harness",
+    "toolkit_version": "0.1.0",
+    "assembly_source": "live_observational_capture",
+    "observational_only": true,
+    "mutation_actions_performed": []
+  },
+  "files": [
+    {
+      "role": "raw_benchmark",
+      "path": "sources/raw_benchmark.json",
+      "sha256": "06f0add8bd4bc6e03f2eec344d38225eca1cd2f350574f9ac688dcf7af5a4d9e",
+      "required": true
+    },
+    {
+      "role": "validator_manifest",
+      "path": "sources/validator_manifest.json",
+      "sha256": "98ad191dbb1eea2b24b362686f9b4fc7e89ffb697a0e72fd4cf39c95bb228719",
+      "required": true
+    },
+    {
+      "role": "collector_version",
+      "path": "sources/collector_version.json",
+      "sha256": "22d571a66c889fcf85ebb5732e3a00c1b924b2a1ae985400bef755b091e344ca",
+      "required": true
+    },
+    {
+      "role": "sample_window",
+      "path": "sources/sample_window.json",
+      "sha256": "97fd66c6f7c309892552091edd307b0bef702aa8a962ccb8ef70d1c87d6ae77e",
+      "required": true
+    }
+  ],
+  "metadata_snapshot": {
+    "raw_benchmark": {
+      "schema_family": "pft.validator_benchmark_raw_capture",
+      "schema_version": "1.0",
+      "capture_id": "live-observation-2026-04-10",
+      "source_kind": "json_rpc",
+      "endpoint": "http://80.209.240.40:5005",
+      "started_at": "2026-04-10T14:32:06+00:00",
+      "ended_at": "2026-04-10T14:32:12+00:00",
+      "observations": [
+        {
+          "sample_index": 0,
+          "captured_at": "2026-04-10T14:32:06+00:00",
+          "metrics": {
+            "ledger_age_seconds": 0.0,
+            "consensus_converge_time_ms": 2000.0,
+            "peer_count": 18.0,
+            "io_latency_ms": 1.0,
+            "load_factor": 1.0
+          }
+        },
+        {
+          "sample_index": 1,
+          "captured_at": "2026-04-10T14:32:09+00:00",
+          "metrics": {
+            "ledger_age_seconds": 0.0,
+            "consensus_converge_time_ms": 2000.0,
+            "peer_count": 18.0,
+            "io_latency_ms": 1.0,
+            "load_factor": 1.0
+          }
+        },
+        {
+          "sample_index": 2,
+          "captured_at": "2026-04-10T14:32:11+00:00",
+          "metrics": {
+            "ledger_age_seconds": 0.0,
+            "consensus_converge_time_ms": 2000.0,
+            "peer_count": 18.0,
+            "io_latency_ms": 1.0,
+            "load_factor": 1.0
+          }
+        }
+      ]
+    },
+    "validator_manifest": {
+      "schema_family": "pft.validator_manifest",
+      "schema_version": "1.0",
+      "validator_id": "pft-hit0ri-testnet-validator",
+      "network": "postfiat-testnet",
+      "client": {
+        "name": "postfiatd",
+        "version": "3.0.0"
+      },
+      "host": {
+        "environment_fingerprint": "docker:testnet-light:pft.hit0ri.xyz",
+        "platform": "linux-amd64"
+      },
+      "config_fingerprint": "sha256:live-observational-2026-04-10"
+    },
+    "collector_version": {
+      "schema_family": "pft.collector_version",
+      "schema_version": "1.0",
+      "collector_name": "pft-observational-rpc-scraper",
+      "collector_version": "2026.04.10",
+      "collection_method": "json_rpc"
+    },
+    "sample_window": {
+      "schema_family": "pft.sample_window",
+      "schema_version": "1.0",
+      "window_id": "window-live-observational-2026-04-10",
+      "started_at": "2026-04-10T14:32:06+00:00",
+      "ended_at": "2026-04-10T14:32:12+00:00",
+      "sample_count": 3,
+      "cadence_seconds": 1,
+      "strategy": "fixed_count"
+    }
+  },
+  "normalized_summary": {
+    "schema_family": "pft.validator_benchmark_summary",
+    "schema_version": "1.0",
+    "generated_at": "2026-04-10T14:32:34+00:00",
+    "capture_id": "live-observation-2026-04-10",
+    "sample_count": 3,
+    "sample_window": {
+      "window_id": "window-live-observational-2026-04-10",
+      "started_at": "2026-04-10T14:32:06+00:00",
+      "ended_at": "2026-04-10T14:32:12+00:00",
+      "cadence_seconds": 1
+    },
+    "metrics": {
+      "ledger_age_seconds": {
+        "latest": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "consensus_converge_time_ms": {
+        "latest": 2000.0,
+        "min": 2000.0,
+        "max": 2000.0,
+        "mean": 2000.0
+      },
+      "peer_count": {
+        "latest": 18.0,
+        "min": 18.0,
+        "max": 18.0,
+        "mean": 18.0
+      },
+      "io_latency_ms": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      },
+      "load_factor": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      }
+    }
+  },
+  "comparability_reference": {
+    "validator": {
+      "network": "postfiat-testnet",
+      "client_name": "postfiatd",
+      "environment_fingerprint": "docker:testnet-light:pft.hit0ri.xyz"
+    },
+    "collector": {
+      "collector_name": "pft-observational-rpc-scraper",
+      "collector_version": "2026.04.10"
+    },
+    "sample_window": {
+      "strategy": "fixed_count"
+    }
+  },
+  "comparability": {
+    "status": "comparable",
+    "comparable": true,
+    "reason_codes": [],
+    "compared_fields": {
+      "validator.network": {
+        "reference": "postfiat-testnet",
+        "actual": "postfiat-testnet"
+      },
+      "validator.client_name": {
+        "reference": "postfiatd",
+        "actual": "postfiatd"
+      },
+      "validator.environment_fingerprint": {
+        "reference": "docker:testnet-light:pft.hit0ri.xyz",
+        "actual": "docker:testnet-light:pft.hit0ri.xyz"
+      },
+      "collector.collector_name": {
+        "reference": "pft-observational-rpc-scraper",
+        "actual": "pft-observational-rpc-scraper"
+      },
+      "collector.collector_version": {
+        "reference": "2026.04.10",
+        "actual": "2026.04.10"
+      },
+      "sample_window.strategy": {
+        "reference": "fixed_count",
+        "actual": "fixed_count"
+      }
+    }
+  }
+}

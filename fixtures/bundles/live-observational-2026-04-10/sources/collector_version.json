@@ -1,0 +1,7 @@
+{
+  "schema_family": "pft.collector_version",
+  "schema_version": "1.0",
+  "collector_name": "pft-observational-rpc-scraper",
+  "collector_version": "2026.04.10",
+  "collection_method": "json_rpc"
+}

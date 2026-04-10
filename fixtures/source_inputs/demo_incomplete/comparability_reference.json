@@ -1,0 +1,14 @@
+{
+  "validator": {
+    "network": "postfiat-testnet",
+    "client_name": "postfiatd",
+    "environment_fingerprint": "docker:testnet-light:xrpld"
+  },
+  "collector": {
+    "collector_name": "pft-observational-rpc-scraper",
+    "collector_version": "2026.04.10"
+  },
+  "sample_window": {
+    "strategy": "fixed_count"
+  }
+}

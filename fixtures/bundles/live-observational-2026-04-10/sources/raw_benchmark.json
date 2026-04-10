@@ -1,0 +1,44 @@
+{
+  "schema_family": "pft.validator_benchmark_raw_capture",
+  "schema_version": "1.0",
+  "capture_id": "live-observation-2026-04-10",
+  "source_kind": "json_rpc",
+  "endpoint": "http://80.209.240.40:5005",
+  "started_at": "2026-04-10T14:32:06+00:00",
+  "ended_at": "2026-04-10T14:32:12+00:00",
+  "observations": [
+    {
+      "sample_index": 0,
+      "captured_at": "2026-04-10T14:32:06+00:00",
+      "metrics": {
+        "ledger_age_seconds": 0.0,
+        "consensus_converge_time_ms": 2000.0,
+        "peer_count": 18.0,
+        "io_latency_ms": 1.0,
+        "load_factor": 1.0
+      }
+    },
+    {
+      "sample_index": 1,
+      "captured_at": "2026-04-10T14:32:09+00:00",
+      "metrics": {
+        "ledger_age_seconds": 0.0,
+        "consensus_converge_time_ms": 2000.0,
+        "peer_count": 18.0,
+        "io_latency_ms": 1.0,
+        "load_factor": 1.0
+      }
+    },
+    {
+      "sample_index": 2,
+      "captured_at": "2026-04-10T14:32:11+00:00",
+      "metrics": {
+        "ledger_age_seconds": 0.0,
+        "consensus_converge_time_ms": 2000.0,
+        "peer_count": 18.0,
+        "io_latency_ms": 1.0,
+        "load_factor": 1.0
+      }
+    }
+  ]
+}

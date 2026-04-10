@@ -1,0 +1,100 @@
+{
+  "schema_family": "pft.validator_benchmark_replay_result",
+  "schema_version": "1.0",
+  "bundle_id": "demo-complete",
+  "verification": {
+    "schema_family": "pft.validator_benchmark_bundle_verification",
+    "schema_version": "1.0",
+    "bundle_id": "demo-complete",
+    "checked_at": "2026-04-10T14:32:00+00:00",
+    "completeness_status": "complete",
+    "reason_codes": [],
+    "findings": [],
+    "comparability": {
+      "status": "comparable",
+      "comparable": true,
+      "reason_codes": [],
+      "compared_fields": {
+        "validator.network": {
+          "reference": "postfiat-testnet",
+          "actual": "postfiat-testnet"
+        },
+        "validator.client_name": {
+          "reference": "postfiatd",
+          "actual": "postfiatd"
+        },
+        "validator.environment_fingerprint": {
+          "reference": "docker:testnet-light:xrpld",
+          "actual": "docker:testnet-light:xrpld"
+        },
+        "collector.collector_name": {
+          "reference": "pft-observational-rpc-scraper",
+          "actual": "pft-observational-rpc-scraper"
+        },
+        "collector.collector_version": {
+          "reference": "2026.04.10",
+          "actual": "2026.04.10"
+        },
+        "sample_window.strategy": {
+          "reference": "fixed_count",
+          "actual": "fixed_count"
+        }
+      }
+    },
+    "summary_regenerated": true
+  },
+  "regenerated_summary": {
+    "schema_family": "pft.validator_benchmark_summary",
+    "schema_version": "1.0",
+    "generated_at": "2026-04-10T14:32:00+00:00",
+    "capture_id": "capture-demo-complete",
+    "sample_count": 3,
+    "sample_window": {
+      "window_id": "window-demo-complete",
+      "started_at": "2026-04-10T08:00:00+00:00",
+      "ended_at": "2026-04-10T08:00:02+00:00",
+      "cadence_seconds": 1
+    },
+    "metrics": {
+      "ledger_age_seconds": {
+        "latest": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "consensus_converge_time_ms": {
+        "latest": 2000.0,
+        "min": 2000.0,
+        "max": 2100.0,
+        "mean": 2050.0
+      },
+      "peer_count": {
+        "latest": 19.0,
+        "min": 18.0,
+        "max": 19.0,
+        "mean": 18.333333
+      },
+      "io_latency_ms": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      },
+      "load_factor": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      }
+    }
+  },
+  "downstream_contract": {
+    "bundle_manifest_path": "bundle_manifest.json",
+    "consumes_sources": [
+      "raw_benchmark",
+      "validator_manifest",
+      "collector_version",
+      "sample_window"
+    ]
+  }
+}

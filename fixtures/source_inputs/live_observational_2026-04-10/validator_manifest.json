@@ -1,0 +1,15 @@
+{
+  "schema_family": "pft.validator_manifest",
+  "schema_version": "1.0",
+  "validator_id": "pft-hit0ri-testnet-validator",
+  "network": "postfiat-testnet",
+  "client": {
+    "name": "postfiatd",
+    "version": "3.0.0"
+  },
+  "host": {
+    "environment_fingerprint": "docker:testnet-light:pft.hit0ri.xyz",
+    "platform": "linux-amd64"
+  },
+  "config_fingerprint": "sha256:live-observational-2026-04-10"
+}

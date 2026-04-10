@@ -1,0 +1,15 @@
+{
+  "schema_family": "pft.validator_manifest",
+  "schema_version": "1.0",
+  "validator_id": "validator-testnet-02",
+  "network": "postfiat-testnet",
+  "client": {
+    "name": "postfiatd",
+    "version": "3.0.0"
+  },
+  "host": {
+    "environment_fingerprint": "docker:testnet-light:xrpld",
+    "platform": "linux-amd64"
+  },
+  "config_fingerprint": ""
+}

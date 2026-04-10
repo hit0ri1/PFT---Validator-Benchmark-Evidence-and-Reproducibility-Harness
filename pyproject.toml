@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-validator-benchmark-evidence-harness"
+version = "0.1.0"
+description = "Versioned validator benchmark evidence bundles and reproducibility harness for Post Fiat."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+pft-benchmark-evidence = "pft_validator_benchmark_evidence.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

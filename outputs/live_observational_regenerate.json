@@ -1,0 +1,50 @@
+{
+  "bundle_id": "live-observational-2026-04-10",
+  "verification_status": "complete",
+  "comparability_status": "comparable",
+  "normalized_summary": {
+    "schema_family": "pft.validator_benchmark_summary",
+    "schema_version": "1.0",
+    "generated_at": "2026-04-10T14:32:48+00:00",
+    "capture_id": "live-observation-2026-04-10",
+    "sample_count": 3,
+    "sample_window": {
+      "window_id": "window-live-observational-2026-04-10",
+      "started_at": "2026-04-10T14:32:06+00:00",
+      "ended_at": "2026-04-10T14:32:12+00:00",
+      "cadence_seconds": 1
+    },
+    "metrics": {
+      "ledger_age_seconds": {
+        "latest": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "consensus_converge_time_ms": {
+        "latest": 2000.0,
+        "min": 2000.0,
+        "max": 2000.0,
+        "mean": 2000.0
+      },
+      "peer_count": {
+        "latest": 18.0,
+        "min": 18.0,
+        "max": 18.0,
+        "mean": 18.0
+      },
+      "io_latency_ms": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      },
+      "load_factor": {
+        "latest": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      }
+    }
+  }
+}

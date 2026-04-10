@@ -1,0 +1,49 @@
+{
+  "schema_family": "pft.validator_benchmark_bundle_verification",
+  "schema_version": "1.0",
+  "bundle_id": "demo-incomplete",
+  "checked_at": "2026-04-10T14:32:00+00:00",
+  "completeness_status": "warning",
+  "reason_codes": [
+    "MISSING_REQUIRED_FIELD"
+  ],
+  "findings": [
+    {
+      "code": "MISSING_REQUIRED_FIELD",
+      "role": "validator_manifest",
+      "field": "config_fingerprint"
+    }
+  ],
+  "comparability": {
+    "status": "comparable",
+    "comparable": true,
+    "reason_codes": [],
+    "compared_fields": {
+      "validator.network": {
+        "reference": "postfiat-testnet",
+        "actual": "postfiat-testnet"
+      },
+      "validator.client_name": {
+        "reference": "postfiatd",
+        "actual": "postfiatd"
+      },
+      "validator.environment_fingerprint": {
+        "reference": "docker:testnet-light:xrpld",
+        "actual": "docker:testnet-light:xrpld"
+      },
+      "collector.collector_name": {
+        "reference": "pft-observational-rpc-scraper",
+        "actual": "pft-observational-rpc-scraper"
+      },
+      "collector.collector_version": {
+        "reference": "2026.04.10",
+        "actual": "2026.04.10"
+      },
+      "sample_window.strategy": {
+        "reference": "fixed_count",
+        "actual": "fixed_count"
+      }
+    }
+  },
+  "summary_regenerated": true
+}
